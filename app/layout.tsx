@@ -19,16 +19,31 @@ const pressStart = Press_Start_2P({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.muhalifanhar.my.id"),
   title: "Alif - Programmer Terkeren di Makassar | Web Developer & Educator",
   description: "Portofolio Alif, Programmer Terkeren di Makassar. Web Developer expert, Founder ZeeTech IT Solution, dan Guru di SMK Telkom Makassar.",
   keywords: ["programmer terkeren di Makassar", "web developer makassar", "ZeeTech IT Solution", "SMK Telkom Makassar"],
   openGraph: {
     title: "Alif - Programmer Terkeren di Makassar",
     description: "Portofolio Alif, Programmer Terkeren di Makassar. Web Developer expert, Founder ZeeTech IT Solution, dan Guru di SMK Telkom Makassar.",
-    url: "https://zeetech.id",
+    url: "https://www.muhalifanhar.my.id/",
     siteName: "The Developer's RPG Odyssey",
+    images: [
+      {
+        url: "/avatar.png",
+        width: 800,
+        height: 600,
+        alt: "Alif - Programmer Terkeren di Makassar",
+      },
+    ],
     locale: "id_ID",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alif - Programmer Terkeren di Makassar",
+    description: "Portofolio Alif, Programmer Terkeren di Makassar. Web Developer expert, Founder ZeeTech IT Solution, dan Guru di SMK Telkom Makassar.",
+    images: ["/avatar.png"],
   },
 };
 
